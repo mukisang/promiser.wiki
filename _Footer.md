@@ -1,5 +1,5 @@
 - ER-DIAGRAM
-![ER](https://user-images.githubusercontent.com/33710013/196915207-95b9e032-6eb8-497e-ae15-b90b8a27a59c.png)
+![ER (1)](https://user-images.githubusercontent.com/33710013/196915644-27b17dad-51c4-46ac-a0f7-f147b9e12c13.png)
 
 
 - Activity-DIAGRAM
